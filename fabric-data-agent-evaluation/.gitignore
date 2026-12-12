@@ -1,0 +1,7 @@
+.env
+.env.*
+!.env.example
+.cache/
+.estado.json
+.venv/
+__pycache__/

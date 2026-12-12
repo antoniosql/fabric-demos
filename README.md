@@ -24,6 +24,7 @@ los mismos datos de FraSoHome, vistos desde ángulos distintos de la plataforma.
 | [**Fabric Product Intelligence**](fabric-product-intelligence/) | Dos sesiones end-to-end: gobierno del dato (calidad, linaje, SQL Database) e IA aplicada (features, scoring de clientes, ontología, Data Agent). | CLI Python · Notebooks · SQL Database in Fabric · Fabric App (Rayfin/React) · Data Agent |
 | [**Fabric Medallion Scaffold**](fabric-medallion-scaffold/) | Diseña sin caos: monta el esqueleto de dominio, workspaces por capa y capacidad, y ejecuta un medallión metadata-driven (Bronze/Silver/Gold) sobre los datos retail de FraSoHome. | Dominios/Workspaces · Notebooks PySpark · REST API · runner local (pandas) |
 | [**Fabric Semantic Views**](fabric-semantic-views/) | Las métricas oficiales de FraSoHome («ventas netas») definidas una vez en YAML de Apache Ossie dentro del lakehouse, publicadas como modelo Direct Lake y consultadas con un Data Agent. | Vistas semánticas (preview) · Apache Ossie · DAX · Data Agent |
+| [**Fabric Data Agent Evaluation**](fabric-data-agent-evaluation/) | Deep Dive «Cómo evaluar un Fabric Data Agent» sin salir de Fabric: golden set, `evaluate_data_agent`, critic prompt, diagnóstico con `_steps` y evaluación programada (sobre AdventureWorks). | Fabric Data Agent SDK · Notebooks · Python (REST API) |
 
 ---
 
@@ -79,6 +80,17 @@ referencia.
 
 → [Ver guía de despliegue](fabric-data-agent/README.md)
 
+### [`fabric-data-agent-evaluation/`](fabric-data-agent-evaluation/) — Cómo evaluar un Fabric Data Agent
+
+Demos del Deep Dive sobre evaluación nativa de data agents con `fabric-data-agent-sdk`, sobre AdventureWorks
+(no FraSoHome). Un agente configurado mal a propósito, un golden set de 20 preguntas con ground truth en SQL
+y cuatro notebooks: línea base, juez laxo frente a estricto, diagnóstico y mejora, y evaluación programada.
+
+- `desplegar.py` idempotente (workspace, lakehouse, notebooks, datos y agente) y `limpiar.py` con modo plan.
+- Resultados en `eval_result.eval_advworks` y `eval_result.eval_advworks_steps` del lakehouse.
+
+→ [Ver guía de despliegue](fabric-data-agent-evaluation/README.md)
+
 ### [`frasohome-fabric-rag-demo/`](frasohome-fabric-rag-demo/) — RAG empresarial
 
 La demo más completa: una aplicación **RAG (Retrieval-Augmented Generation)** de extremo a extremo
@@ -116,6 +128,7 @@ Cada demo es autocontenida — no comparten código ni dependencias entre sí:
 fabric-demos/
 ├── fabric-ai-functions/          # Notebook + scripts PowerShell + datos + config propia
 ├── fabric-data-agent/            # Notebooks + scripts PowerShell + datos + config propia
+├── fabric-data-agent-evaluation/ # Deep Dive evaluación: generador de notebooks + desplegar/limpiar en Python
 ├── fabric-medallion-scaffold/    # Infra Python (REST API) + notebooks PySpark + runner local + datos
 ├── frasohome-fabric-rag-demo/    # App React + SQL + User Data Functions + venv + requirements.txt
 ├── fabric-product-intelligence/  # CLI Python + notebooks + SQL + Fabric App + datos + venv propia
