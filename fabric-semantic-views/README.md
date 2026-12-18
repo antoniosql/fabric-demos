@@ -1,6 +1,6 @@
 # Fabric Semantic Views — «ventas netas» se define una vez, con Apache Ossie
 
-Demo de la sesión de MIDP **«Vistas semánticas en Fabric: “ventas netas” se define una vez, junto al dato,
+Demo de la sesión **«Vistas semánticas en Fabric: “ventas netas” se define una vez, junto al dato,
 con Apache Ossie»**. Define las métricas oficiales de FraSoHome como una vista semántica en YAML (formato
 Apache Ossie) dentro del lakehouse, la publica como modelo Direct Lake de solo lectura y la consulta con un
 Data Agent. El tercer acto enseña qué parte de Ossie entiende Fabric hoy.
@@ -29,7 +29,7 @@ Ossie: las métricas en DAX.
 ## Puesta en marcha desde cero
 
 La demo es autocontenida: lleva los CSV, el código PySpark y los notebooks, y un script crea el workspace
-y el lakehouse en tu tenant. No necesitas el repositorio de Tenerife.
+y el lakehouse en tu tenant.
 
 ```powershell
 cd fabric-semantic-views
