@@ -1,5 +1,5 @@
-# FraSoHome · acto 3 · qué parte de Ossie entiende Fabric
-# Se sube DESPUÉS del acto 1 y se borra en el reset. Esperado al publicar (según la referencia de Learn, 2026-11):
+# FraSoHome · apartado extra del README · qué parte de Ossie entiende Fabric
+# Súbelo DESPUÉS de publicar schema.yaml y metrics-ventas.yaml. Esperado al publicar (según la referencia de Learn, 2026-11):
 #   - el dialecto ANSI_SQL de "Ventas brutas dos dialectos" se ignora con aviso (se publica la versión DAX)
 #   - "Ventas brutas solo SQL" se omite: no tiene dialecto DAX
 #   - ai_context se descarta con aviso

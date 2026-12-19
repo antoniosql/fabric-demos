@@ -455,7 +455,7 @@ def cmd_deploy(fx: Fabric, cfg: Config, args) -> int:
     if not args.run:
         print("Siguiente paso: `python scripts/fabdemo.py run` (o ejecuta 00 y 01 desde el portal).")
     else:
-        print("Siguiente paso: sigue el guion del README (acto 1: New semantic view en el lakehouse).")
+        print("Siguiente paso: la «Demo 1» del README (New semantic view en el lakehouse).")
     return 0
 
 

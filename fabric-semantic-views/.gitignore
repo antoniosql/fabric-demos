@@ -3,3 +3,7 @@
 
 # Configuración local y secretos
 .env
+
+# Preparación de la sesión (solo local)
+ensayo/
+capturas/

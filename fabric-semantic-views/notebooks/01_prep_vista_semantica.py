@@ -5,7 +5,7 @@
 # - `gold_fact_movimientos`: la tabla de hechos con una columna `fecha` sin hora.
 # - `gold_dim_fecha`: calendario diario 2024-2026.
 #
-# Requisito: haber ejecutado `00_build_lakehouse`. Al final saca las cifras de referencia del acto 1.
+# Requisito: haber ejecutado `00_build_lakehouse`. Al final saca las cifras para validar la vista publicada.
 
 # %%
 from pyspark.sql import functions as F
