@@ -33,7 +33,7 @@ y el lakehouse en tu tenant.
 
 ```powershell
 cd fabric-semantic-views
-py -m venv .venv ; .\.venv\Scripts\Activate.ps1
+python -m venv .venv ; .\.venv\Scripts\Activate.ps1
 pip install -r requirements.txt
 
 copy .env.example .env        # y rellena la capacidad, el nombre del workspace y del lakehouse
@@ -90,7 +90,7 @@ Los IDs desplegados quedan en `.state/` (fuera de git).
 Los notebooks se escriben como `.py` con celdas `# %%` (se revisan bien en git) y `deploy` los convierte a
 `.ipynb` al publicarlos.
 
-### Qué se reutilizó de Tenerife y qué cambia
+### Qué se reutilizó y qué cambia
 
 `normalize.py`, `silver.py`, `gold.py` e `io.py` son copia literal de
 [`tenerife-summer-sessions-2026`](https://github.com/antoniosql/materiales-sesiones/tree/main/tenerife-summer-sessions-2026).
