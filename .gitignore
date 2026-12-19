@@ -2,6 +2,7 @@
 .venv/
 venv/
 env/
+ensayo/
 __pycache__/
 *.pyc
 .pytest_cache/
